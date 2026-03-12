@@ -20,7 +20,7 @@ from google.genai import types
 from PIL import Image
 import io, os
 
-API_KEY = "os.environ["GEMINI_API_KEY"]"
+API_KEY = os.environ["GEMINI_API_KEY"]
 client = genai.Client(api_key=API_KEY)
 
 prompts = [
